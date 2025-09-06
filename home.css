@@ -1,0 +1,389 @@
+body {
+    font-family: 'Tajawal', Arial, sans-serif;
+    background: #f8f8f8;
+    margin: 0;
+    direction: rtl;
+}
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    min-height: 100vh;
+}
+.sidebar {
+    background: #70d1be;
+    width: 250px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 32px 16px 24px 16px;
+}
+.sidebar h2 {
+    display: inline;
+    font-size: 2em;
+    margin-bottom: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #000;
+}
+.sidebar h2::first-letter{
+    color: #21a88a;
+}
+#logo1 img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+.sidebar ul li {
+    font-size: 1.15em;
+    margin: 20px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background 0.2s;
+    padding: 10px 8px;
+    border-radius: 10px;
+}
+.sidebar ul li:hover, .sidebar-bottom div:hover {
+    background: #21a88a;
+}
+.icon {
+    font-size: 1.3em;
+}
+.sidebar-bottom {
+    margin-top: 24px;
+}
+.sidebar-bottom div {
+    font-size: 1.1em;
+    margin: 12px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border-radius: 10px;
+    padding: 8px 6px;
+}
+
+main {
+    flex: 1;
+    padding: 32px 40px 32px 40px;
+    background: #fff;
+}
+
+header {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 16px;
+}
+header h1 {
+    font-size: 2.2em;
+    margin: 0;
+    font-weight: bold;
+}
+header p {
+    margin: 4px 0 0 0;
+    color: #222;
+    font-size: 1.1em;
+}
+
+.courses-section h2 {
+    font-size: 1.3em;
+    margin-bottom: 12px;
+}
+.courses-list {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 24px;
+}
+.courses-list img {
+    width: 150px;
+    height: 190px;
+    border-radius: 5px;
+    object-fit: cover;
+    border: 3px solid #28b59f;
+    background: #fff;
+    box-shadow: 0 2px 8px #0001;
+}
+.view-btn {
+    background: #28b59f;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 1.2em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.view-btn:hover {
+    background: #21a88a;
+}
+
+.quiz-section {
+    margin-bottom: 22px;
+}
+.quiz-card {
+    background: #28b59f;
+    color: #fff;
+    padding: 22px 32px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+.quiz-card h3 {
+    font-size: 1.2em;
+    margin: 0 0 6px 0;
+}
+.quiz-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 22px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+.quiz-btn:hover {
+    background: #333;
+}
+
+.assignment-section h3 {
+    margin-top: 0;
+    font-size: 1.1em;
+}
+.assignment-card {
+    background: #28b59f;
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+.assignment-card img {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border: 2px solid #fff;
+}
+.assignment-card strong {
+    font-size: 1.1em;
+    display: block;
+}
+.assignment-card p {
+    margin: 2px 0 0 0;
+    font-size: 0.95em;
+}
+.enroll-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+.enroll-btn:hover {
+    background: #333;
+}
+
+.activities-section h3 {
+    font-size: 1.1em;
+    margin-bottom: 12px;
+}
+.activities-list {
+    display: flex;
+    gap: 16px;
+}
+.activity {
+    background: #28b59f;
+    color: #fff;
+    border-radius: 50%;
+    width: 74px;
+    height: 74px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.1em;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+.activity:hover {
+    background: #21a88a;
+}
+.activity p {
+    font-size: 0.7em;
+    margin: 0;
+    font-weight: bold;
+}
+
+.right-sidebar {
+    width: 270px;
+    background: #e9f8f5;
+    padding: 36px 18px 0 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    box-shadow: -1px 0 8px #0001;
+}
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 22px;
+}
+.teachers-section {
+    margin-top: 32px;
+    width: 100%;
+    text-align: center;
+}
+.teachers-section h3 {
+    font-size: 1.1em;
+    margin-bottom: 12px;
+}
+.teachers-list {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+}
+.teachers-list img {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #28b59f;
+    background: #fff;
+    box-shadow: 0 2px 8px #0001;
+}
+
+
+button,
+.view-btn,
+.quiz-btn,
+.enroll-btn,
+.activity {
+    transition: 
+        background 0.25s cubic-bezier(.4,0,.2,1),
+        color 0.25s cubic-bezier(.4,0,.2,1),
+        box-shadow 0.25s cubic-bezier(.4,0,.2,1),
+        transform 0.18s cubic-bezier(.4,0,.2,1);
+}
+
+
+button:hover,
+.view-btn:hover,
+.quiz-btn:hover,
+.enroll-btn:hover {
+    background: #21a88a;
+    color: #fff;
+    box-shadow: 0 4px 16px #21a88a33;
+    transform: translateY(-3px) scale(1.05);
+}
+
+
+.activity:hover {
+    background: #21a88a;
+    color: #fff;
+    box-shadow: 0 4px 16px #21a88a33;
+    transform: scale(1.08) rotate(-3deg);
+}
+
+
+button:active,
+.view-btn:active,
+.quiz-btn:active,
+.enroll-btn:active,
+.activity:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 8px #21a88a22;
+}
+
+@media (max-width: 1100px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar, .right-sidebar {
+        width: 100%;
+        min-height: auto;
+        box-shadow: none;
+        flex-direction: row;
+    }
+    main {
+        padding: 18px 3vw;
+    }
+}
+
+body.dark-mode {
+    background: #181c1f !important;
+    color: #e2e2e2 !important;
+}
+body.dark-mode main {
+    background: #23272b !important;
+    color: #e2e2e2 !important;
+}
+body.dark-mode .sidebar {
+    background: #29524b !important;
+    color: #fff !important;
+}
+body.dark-mode .sidebar h2 {
+    color: #fff !important;
+}
+body.dark-mode .sidebar ul li,
+body.dark-mode .sidebar-bottom div {
+    background: none !important;
+    color: #e2e2e2 !important;
+}
+body.dark-mode .sidebar ul li:hover,
+body.dark-mode .sidebar-bottom div:hover {
+    background: #21a88a !important;
+    color: #fff !important;
+}
+body.dark-mode .right-sidebar {
+    background: #29524b !important;
+    color: #e2e2e2 !important;
+}
+body.dark-mode .quiz-card,
+body.dark-mode .assignment-card,
+body.dark-mode .activity {
+    background: #21a88a !important;
+    color: #fff !important;
+}
+body.dark-mode input,
+body.dark-mode select {
+    background: #23272b !important;
+    color: #fff !important;
+    border: 1px solid #21a88a !important;
+}
+body.dark-mode button,
+body.dark-mode .view-btn,
+body.dark-mode .quiz-btn,
+body.dark-mode .enroll-btn {
+    background: black !important;
+    color: #fff !important;
+}
+body.dark-mode button:hover,
+body.dark-mode .view-btn:hover,
+body.dark-mode .quiz-btn:hover,
+body.dark-mode .enroll-btn:hover {
+    background: #28b59f !important;
+    color: #fff !important;
+}
